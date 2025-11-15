@@ -11,3 +11,15 @@ else
   # houston we have a problem
   exit 1
 fi
+
+cp -Rf andraxbin/* /opt/ANDRAX/bin
+
+if [ $? -eq 0 ]
+then
+  # Result is OK! Just continue...
+  echo "Copy andraxbin files... PASS!"
+else
+  # houston we have a problem
+  exit 1
+fi
+
