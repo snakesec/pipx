@@ -1,0 +1,3 @@
+# Prototype installer
+
+This is an experiment on the viability of using PIPX in ANDRAX-NG's HARDBASED to manage Python packages while taking up as little space as possible...
