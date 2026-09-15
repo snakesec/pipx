@@ -1,5 +1,5 @@
 #!/bin/bash
 
-source /opt/ANDRAX/python3.13/bin/activate
+source /opt/ANDRAX/python3/bin/activate
 
-PIPX_HOME=/opt/ANDRAX/pipx PIPX_BIN_DIR=/opt/ANDRAX/pipx/bin PIPX_MAN_DIR=/opt/ANDRAX/pipx/man /opt/ANDRAX/python3.13/bin/pipx "$@"
+PIPX_HOME=/opt/ANDRAX/pipx PIPX_BIN_DIR=/opt/ANDRAX/pipx/bin PIPX_MAN_DIR=/opt/ANDRAX/pipx/man /opt/ANDRAX/python3/bin/pipx "$@"

@@ -1,7 +1,14 @@
 
-source /opt/ANDRAX/python3.13/bin/activate
+VENV_PATH="/opt/ANDRAX/python3"
 
-/opt/ANDRAX/python3.13/bin/pip3 install pipx==1.8.0
+if [ ! -d "$VENV_PATH" ]; then
+    echo "Virtual environment not found. Creating it at $VENV_PATH..."
+    python3 -m venv "$VENV_PATH"
+fi
+
+source "$VENV_PATH/bin/activate"
+
+/opt/ANDRAX/python3/bin/pip3 install pipx==1.17.2
 
 if [ $? -eq 0 ]
 then
