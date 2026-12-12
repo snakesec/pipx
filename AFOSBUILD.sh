@@ -8,7 +8,7 @@ fi
 
 source "$VENV_PATH/bin/activate"
 
-/opt/ANDRAX/python3/bin/pip3 install pipx==1.17.2
+/opt/ANDRAX/python3/bin/pip3 install pipx==1.21.2
 
 if [ $? -eq 0 ]
 then
